@@ -1,0 +1,16 @@
+[
+  {
+    "rental_id": 1,
+    "gear_code": "G01",
+    "days": 4,
+    "price_ft": 8400,
+    "_returned": true
+  },
+  {
+    "rental_id": 2,
+    "gear_code": "G01",
+    "days": 3,
+    "price_ft": 6600,
+    "_returned": false
+  }
+]
